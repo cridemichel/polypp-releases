@@ -1,6 +1,9 @@
-/* SPDX-License-Identifier: GPL-3.0-only OR LicenseRef-quarticpp-Commercial
- * Copyright (c) 2026 Cristiano De Michele
- * See LICENSE (GPL-3.0) and LICENSE-COMMERCIAL.md for commercial licensing.
+/* SPDX-License-Identifier: LicenseRef-polypp-Proprietary
+ * Copyright (c) 2026 Cristiano De Michele and Cristian Burrini.
+ * All rights reserved.
+ *
+ * Proprietary software.  This repository grants no licence to use, copy,
+ * modify or distribute polypp in source or binary form.  See NOTICE.md.
  */
 
 #ifndef POLYPP_CAPI_H

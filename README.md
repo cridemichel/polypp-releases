@@ -9,6 +9,8 @@ This repository hosts the official prebuilt binary distributions for **`polypp`*
 
 > **Binary-Only Distribution:** This repository contains only prebuilt SDK archives, Python wheels, SHA-256 checksums, and the public C11 header ([`include/polypp/polypp_capi.h`](include/polypp/polypp_capi.h)).
 
+> **Licensing:** polypp is proprietary software, and this repository grants no licence. See [NOTICE.md](NOTICE.md).
+
 ---
 
 ## Quick Install
